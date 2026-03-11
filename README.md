@@ -1,16 +1,13 @@
-## Hi there 👋
+Wisdom Zerit Teklay Sebhatleab is a prolific author, philosopher, and analyst—a visionary dedicated to the architecture of global peace. With a monumental body of work spanning 44 books, this architect of peace and architect of consciousness has established a singular reputation for "problem-solving literature": works designed not merely to critique the world's failings, but to engineer their solutions.
 
-<!--
-**ZERITONIAN/ZERITONIAN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Born in 1981 in Eritrea during the independence struggle, he is the son of Teklay Sebhatleab Gerkiel, an Eritrean freedom fighter who believed that geography should never be destiny. While studying at the University of Asmara, he joined the student demonstrations of 2000–2001. When the government responded with mass arrests, forced labor at Wi'a Military Camp, and the deaths of fellow students, he made the difficult decision to leave Eritrea to save his life from political persecution—an experience that profoundly shaped his lifelong commitment to justice, freedom, and the protection of human dignity.
 
-Here are some ideas to get you started:
+This thinker and global systems architect writes with an unwavering philosophy: "Everything I write is to solve problems, not to cause problems." His intellectual labor serves the preservation of human life and the restoration of democratic ideals. One of his 44 books, The Champion of Peace vs. the Forever War Machine, challenges the engineering of global conflict: The Forever War Machine represents the culmination of his research into the intersection of economics, law, and international security. It is a clinical analysis and solution-oriented blueprint for dismantling America's self-perpetuating military-industrial complex, offering six legislative frameworks to restore constitutional war powers, transition to a peace economy, and replace perpetual intervention with sustainable global stability.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+He is the founder of ZeriTonianism, a philosophy whose only commandment is "Zero enemies, infinite bridges," and the founding father and president of the Wisdom People Party (also referred to as the Wisdom World People Party). He established Amazoxa Peace University (also referenced as the University of Wisdom), an institution dedicated to fostering global harmony and personal empowerment, where he serves as president and was its first graduate.
+
+Wisdom Zerit Teklay Sebhatleab is a thinker, visionary, and architect of peace dedicated to re-engineering the systems that govern global stability. With a deep focus on the intersection of human psychology, global interventionism, and sustainable development, Sebhatleab challenges the inevitability of conflict. His work serves as a technical and moral guide for those looking to dismantle the "Forever War Machine" and replace it with a blueprint for a flourishing, peaceful future.
+
+
+
+
